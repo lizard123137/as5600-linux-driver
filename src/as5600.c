@@ -349,7 +349,7 @@ static int as5600_probe(struct i2c_client *client)
 }
 
 static const struct of_device_id as5600_match[] = {
-	{ .compatible = "infineon,as5600" },
+	{ .compatible = "ams,as5600" },
 	{}
 };
 MODULE_DEVICE_TABLE(of, as5600_match);

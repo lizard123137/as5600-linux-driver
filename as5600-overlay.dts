@@ -12,7 +12,7 @@
 			#size-cells = <0>;
 
 			as5600@36 {
-				compatible = "infineon,as5600";
+				compatible = "ams,as5600";
 				reg = <0x36>;
 				status = "okay";
 			};
