@@ -1,7 +1,5 @@
 # as5600-linux-driver
 
-**This driver is not finished! It implements some functionality, but it is still a work in progress.** 
-
 This project is a **Linux Driver** for a **Magnetic Contactless Potentiometer** called the **AS5600**.
 
 ## Userspace Interface
